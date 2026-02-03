@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# FastAPI server runtime files
+*.log
+*.pid
+*.sock
+*.sqlite3
+*.db
+
+# FAISS index and vectorstore files
+/data/faiss_index.pkl
+/data/*.pkl
+/data/docs/
+
+# Python virtual environment
+venv/
+
+# Docker-related files
+Dockerfile
+docker-compose.yml
+
+# Dependency directories
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Miscellaneous files
+*.bak
+*.tmp
+*.swp
+
+# Pytest cache and other generated files
+*.cache
+pytest_cache/
